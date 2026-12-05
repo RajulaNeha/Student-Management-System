@@ -24,3 +24,15 @@ A web-based application for managing student records.
 ## Data Storage
 Student records are stored in browser Local Storage.
 
+
+
+
+
+
+
+
+
+## Project Screenshot
+
+![Student Management System](student-management-system.png)
+
