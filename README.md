@@ -23,17 +23,6 @@ A web-based application for managing student records.
 
 
 
-
-
-![Student Management System](student-management-system.png)
-
-
-
-
-
-
-
-
 ## Project Screenshot
 
 ![Student Management System](student-management-system.png)
