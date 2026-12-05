@@ -21,9 +21,10 @@ A web-based application for managing student records.
 2. Open index.html in your browser.
 3. Start managing student records.
 
-## Data Storage
-Student records are stored in browser Local Storage.
 
+
+
+![Student Management System](student-management-system.png)
 
 
 
