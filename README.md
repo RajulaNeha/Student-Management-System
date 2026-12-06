@@ -21,6 +21,9 @@ A web-based application for managing student records.
 2. Open index.html in your browser.
 3. Start managing student records.
 
+## Project Screenshot
+
+![Student Management System](./student-management-system.png.jpg)
 
 
 ## Project Screenshot
